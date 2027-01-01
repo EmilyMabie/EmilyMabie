@@ -1,5 +1,7 @@
 ## Hi there, internet community! 👋
 
+**Website: [emilymabie.github.io](https://emilymabie.github.io/)** for my talks, results, writing, and speaker bios.
+
 My name is **Emily Mabie** (she/her), and I'm an **AI Innovation Lead** at [Zapier](https://zapier.com/) (since August 2026). I lead external HR by Zapier innovation: enterprise workshops, AI adoption programs, and thought leadership.
 
 **Open to hearing from startups, established enterprises, and anything in between.** I work remote from Madison, Wisconsin, and while I love traveling for work, I'm not open to relocating.
