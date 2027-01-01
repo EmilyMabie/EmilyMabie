@@ -2,11 +2,11 @@
 
 **Website: [emilymabie.github.io](https://emilymabie.github.io/)** for my talks, results, writing, and speaker bios.
 
-My name is **Emily Mabie** (she/her), and I'm an **AI Innovation Lead** at [Zapier](https://zapier.com/) (since August 2026). I lead external HR by Zapier innovation: enterprise workshops, AI adoption programs, and thought leadership.
+My name is **Emily Mabie** (she/her), and I'm an **AI Innovation Lead** at [Zapier](https://zapier.com/) (since August 2026). I lead customer-facing innovation for Zapier's human resources line of business: enterprise workshops, AI adoption programs, enablement, and public speaking.
 
 **Open to hearing from startups, established enterprises, and anything in between.** I work remote from Madison, Wisconsin, and while I love traveling for work, I'm not open to relocating.
 
-**Focus:** AI enablement, AI adoption, AI transformation, AI fluency, HR and People automation, marketing and thought leadership.
+**Focus:** AI enablement, AI adoption, AI transformation, AI fluency, HR and People automation, marketing and public speaking.
 
 I'm also a frequent contributor to industry conversations on AI's impact on the workforce, with commentary featured in [Fast Company](https://www.fastcompany.com/), [TechRadar](https://www.techradar.com/pro/lots-of-businesses-are-replacing-workers-with-ai-agents-but-its-not-a-simple-swap), [Deel](https://www.deel.com/blog/ai-training-guide/), [People Managing People](https://peoplemanagingpeople.com/hr-operations/ai-transformation-for-mid-market-companies/), and [TechStrong TV](https://techstrong.tv/).
 
