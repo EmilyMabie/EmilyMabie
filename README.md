@@ -2,6 +2,10 @@
 
 My name is **Emily Mabie** (she/her), and I'm an **AI Innovation Lead** at [Zapier](https://zapier.com/) (since August 2026). I lead external HR by Zapier innovation: enterprise workshops, AI adoption programs, and thought leadership.
 
+**Open to hearing from startups, established enterprises, and anything in between.** I work remote from Madison, Wisconsin, and while I love traveling for work, I'm not open to relocating.
+
+**Focus:** AI enablement, AI adoption, AI transformation, AI fluency, HR and People automation, marketing and thought leadership.
+
 I'm also a frequent contributor to industry conversations on AI's impact on the workforce, with commentary featured in [Fast Company](https://www.fastcompany.com/), [TechRadar](https://www.techradar.com/pro/lots-of-businesses-are-replacing-workers-with-ai-agents-but-its-not-a-simple-swap), [Deel](https://www.deel.com/blog/ai-training-guide/), [People Managing People](https://peoplemanagingpeople.com/hr-operations/ai-transformation-for-mid-market-companies/), and [TechStrong TV](https://techstrong.tv/).
 
 Before this I was Zapier's first **Sr. AI Automation Engineer for HR**, and before that a **Sr. Learning Designer** focused on manager enablement. I was the **first Instructional Designer** at Coding Dojo and started its Instructional Design department, where I designed curriculum, led retention initiatives, and founded the org's first LGBTQIA+ affinity group.
@@ -9,7 +13,7 @@ Before this I was Zapier's first **Sr. AI Automation Engineer for HR**, and befo
 - 🤖 I build AI agents and automation workflows that solve real HR problems at scale.
 - 🎤 I speak and write about AI fluency, workforce transformation, and the future of HR.
 - 💡 Ask me about: AI automation for HR, building AI fluency programs, learning design, or career pivots.
-- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/emily-mabie/) · emily.mabie@zapier.com
+- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/emily-mabie/) · emily.mabie@zapier.com · schmertort@gmail.com (my personal inbox gets a lot of spam, so please make your intentions clear in the subject line or I might miss it)
 - ⚡ Fun fact: I'm a former swing dancing instructor and DJ, and I still can't resist a good lindy hop.
 
 <br/>
